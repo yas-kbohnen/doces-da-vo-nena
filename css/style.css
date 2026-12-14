@@ -597,8 +597,9 @@ textarea {
   transition: border-color var(--transicao);
 }
 
-.item__qtd {
-  width: 72px; /* vem depois da regra geral dos inputs para não ficar com 100% */
+/* input.item__qtd é mais específico que input[type="number"], então vence a largura de 100% */
+input.item__qtd {
+  width: 72px;
 }
 
 input:hover,
