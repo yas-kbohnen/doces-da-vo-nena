@@ -47,6 +47,7 @@
   --cor-sucesso: #7DD3A0;
   --cor-rodape-fundo: #1A120E;
   --cor-rodape-texto: #F3D9C4;
+  color-scheme: dark;
 
   /* Detalhes */
   --sombra: 0 4px 16px rgba(0, 0, 0, 0.4);
