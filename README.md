@@ -39,11 +39,18 @@ doces-da-vo-nena/
 └── README.md
 ```
 
-## Aprendizados
+## Destaques técnicos
 
-O mais desafiador foi transformar as regras da confeitaria em código: mínimo de 25 docinhos, venda de 25 em 25, cinco dias de antecedência e nada de retirada aos domingos e segundas. Aprendi a calcular em centavos para evitar erros de arredondamento e a tratar datas no fuso local, porque `new Date("2026-12-19")` usa o horário de Greenwich e pode mudar o dia. Também aprendi a separar os dados da apresentação: o cardápio e o simulador nascem da mesma lista de produtos, então um preço muda num lugar só.
+- As regras da confeitaria viraram código: mínimo de 25 docinhos, venda de 25 em 25, cinco dias de antecedência e nada de retirada aos domingos e segundas.
+- Os valores são calculados em centavos, para evitar erros de arredondamento.
+- As datas são tratadas no fuso local, porque `new Date("2026-12-19")` usa o horário de Greenwich e pode mudar o dia.
+- Dados separados da apresentação: o cardápio e o simulador nascem da mesma lista de produtos, então um preço muda num lugar só.
+
+## Como foi feito
+
+Este projeto foi desenvolvido com auxílio de IA (Claude, da Anthropic). Fiz o planejamento do site e das regras de negócio, escrevi e revisei os textos, testei o funcionamento e publiquei no GitHub Pages. O código foi gerado com a IA, e estou estudando cada parte para evoluir o projeto com melhorias minhas.
 
 ## Créditos
 
-Empresa e preços fictícios. Ilustrações em SVG feitas para este projeto.
-Desenvolvido por Yasmin Kaefer Bohnen.
+Empresa e preços fictícios. Ilustrações em SVG geradas para este projeto.
+Desenvolvido por Yasmin Kaefer Bohnen, com auxílio do Claude (IA).
