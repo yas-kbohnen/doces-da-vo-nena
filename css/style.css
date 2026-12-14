@@ -301,6 +301,21 @@ a {
   margin: 0 auto 32px;
 }
 
+/*Botão para alteraçõa do tema*/
+.mudar-tema {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: none;
+  border-radius: var(--raio);
+  background: transparent;
+  cursor: pointer;
+}
+
 /* ---------- Topo (hero) ---------- */
 .hero {
   padding: 40px 0 56px;
