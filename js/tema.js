@@ -34,7 +34,14 @@ botaoMudarTema.addEventListener('click', () => {
 });
 
 const temaSalvo = lerTemaSalvo();
+const sistemaEscuro = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-if (temaSalvo === 'escuro') {
+let temaInicial = temaSalvo;
+
+if (temaInicial === null) {
+  temaInicial = sistemaEscuro ? 'escuro' : 'claro';
+}
+
+if (temaInicial === 'escuro') {
   aplicarTema('escuro');
 }
