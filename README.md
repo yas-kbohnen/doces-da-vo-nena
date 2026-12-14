@@ -35,7 +35,8 @@ doces-da-vo-nena/
 │   ├── produtos.js     (a lista de produtos e a formatação de preços)
 │   ├── menu.js         (menu responsivo)
 │   ├── cardapio.js     (cards do cardápio gerados a partir da lista)
-│   └── encomenda.js    (simulador, regras, validação)
+│   ├── encomenda.js    (simulador, regras, validação)
+|   └── tema.js         (modo claro/escuro)
 ├── img/
 └── README.md
 ```
@@ -49,7 +50,7 @@ doces-da-vo-nena/
 
 ## Como foi feito
 
-Este projeto foi desenvolvido com auxílio de IA (Claude, da Anthropic). Fiz o planejamento do site e das regras de negócio, escrevi e revisei os textos, testei o funcionamento e publiquei no GitHub Pages. O código foi gerado com a IA, e estou estudando cada parte para evoluir o projeto com melhorias minhas.
+Este projeto foi desenvolvido com auxílio de IA (Claude). Fiz o planejamento do site e das regras de negócio, escrevi e revisei os textos, testei o funcionamento e publiquei no GitHub Pages. O código foi gerado com a IA, e estou estudando cada parte para evoluir o projeto com melhorias minhas. O modo claro/escuro foi a primeira melhoria que implementei por conta própria, com a IA apenas revisando e tirando dúvidas.
 
 ## Créditos
 
