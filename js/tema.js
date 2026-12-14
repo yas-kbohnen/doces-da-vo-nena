@@ -10,7 +10,7 @@ function mudarTemaClaro() {
 
 botaoMudarTema.addEventListener('click', () => {
   const tema = document.documentElement.dataset.tema === 'escuro';
-  if (tema) {
+  if (estaEscuro) {
     mudarTemaClaro();
   } else {
     mudarTemaEscuro();
