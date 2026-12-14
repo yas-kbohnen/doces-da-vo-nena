@@ -1,6 +1,22 @@
 const botaoMudarTema = document.querySelector('.mudar-tema');
 const iconeTema = botaoMudarTema.querySelector('span');
 
+function salvarTema(tema) {
+  try {
+    localStorage.setItem('docesDaVoNena.tema', tema);
+  } catch (erro) {
+    // sem localStorage: o tema muda, só não fica salvo
+  }
+}
+
+function lerTemaSalvo() {
+  try {
+    return localStorage.getItem('docesDaVoNena.tema');
+  } catch (erro) {
+    return null;
+  }
+}
+
 function aplicarTema(tema) {
   const estaEscuro = tema === 'escuro';
 
@@ -14,10 +30,10 @@ botaoMudarTema.addEventListener('click', () => {
   const novoTema = estaEscuro ? 'claro' : 'escuro';
 
   aplicarTema(novoTema);
-  localStorage.setItem('docesDaVoNena.tema', novoTema);
+  salvarTema(novoTema);
 });
 
-const temaSalvo = localStorage.getItem('docesDaVoNena.tema');
+const temaSalvo = lerTemaSalvo();
 
 if (temaSalvo === 'escuro') {
   aplicarTema('escuro');
