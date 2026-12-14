@@ -30,4 +30,4 @@ if (temaSalvo === 'escuro') {
   mudarTemaEscuro();
 } else {
   mudarTemaClaro();
-};
+}
