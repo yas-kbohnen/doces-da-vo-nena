@@ -23,3 +23,11 @@ botaoMudarTema.addEventListener('click', () => {
     mudarTemaEscuro();
   }
 });
+
+const temaSalvo = localStorage.getItem('docesDaVoNena.tema');
+
+if (temaSalvo === 'escuro') {
+  mudarTemaEscuro();
+} else {
+  mudarTemaClaro();
+};
