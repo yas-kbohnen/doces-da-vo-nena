@@ -36,7 +36,7 @@ doces-da-vo-nena/
 │   ├── menu.js         (menu responsivo)
 │   ├── cardapio.js     (cards do cardápio gerados a partir da lista)
 │   ├── encomenda.js    (simulador, regras, validação)
-|   └── tema.js         (modo claro/escuro)
+│   └── tema.js         (modo claro/escuro)
 ├── img/
 └── README.md
 ```
