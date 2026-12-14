@@ -1,33 +1,24 @@
 const botaoMudarTema = document.querySelector('.mudar-tema');
 const iconeTema = botaoMudarTema.querySelector('span');
 
-function mudarTemaEscuro() {
-  document.documentElement.dataset.tema = 'escuro';
-  iconeTema.textContent = 'light_mode';
-  botaoMudarTema.setAttribute('aria-label', 'Ativar modo claro');
-  localStorage.setItem('docesDaVoNena.tema', 'escuro');
-}
+function aplicarTema(tema) {
+  const estaEscuro = tema === 'escuro';
 
-function mudarTemaClaro() {
-  document.documentElement.dataset.tema = 'claro';
-  iconeTema.textContent = 'dark_mode';
-  botaoMudarTema.setAttribute('aria-label', 'Ativar modo escuro');
-  localStorage.setItem('docesDaVoNena.tema', 'claro');
+  document.documentElement.dataset.tema = ???;
+  iconeTema.textContent = estaEscuro ? 'light_mode' : 'dark_mode';
+  botaoMudarTema.setAttribute('aria-label', estaEscuro ? 'Ativar modo claro' : 'Ativar modo escuro');
 }
 
 botaoMudarTema.addEventListener('click', () => {
   const estaEscuro = document.documentElement.dataset.tema === 'escuro';
-  if (estaEscuro) {
-    mudarTemaClaro();
-  } else {
-    mudarTemaEscuro();
-  }
+  const novoTema = estaEscuro ? 'claro' : 'escuro';
+
+  aplicarTema(novoTema);
+  localStorage.setItem('docesDaVoNena.tema', novoTema);
 });
 
 const temaSalvo = localStorage.getItem('docesDaVoNena.tema');
 
 if (temaSalvo === 'escuro') {
-  mudarTemaEscuro();
-} else {
-  mudarTemaClaro();
+  aplicarTema('escuro');
 }
