@@ -314,7 +314,7 @@ a {
   cursor: pointer;
   color: var(--cor-primaria);
   align-items: center;
-  transition: background-color var(--transicao), transform var(--transicao), box-shadow var(--transicao);
+  transition: background-color var(--transicao), color var(--transicao), transform var(--transicao), box-shadow var(--transicao);
 }
 
 .mudar-tema:hover {
