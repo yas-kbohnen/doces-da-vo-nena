@@ -19,7 +19,7 @@
   --cor-borda: #E3CDB8;
   --cor-sucesso: #2E7D4F;
   --cor-rodape-fundo: #3B2A22;
-  --cor-rodape-texto #F3D9C4;
+  --cor-rodape-texto: #F3D9C4;
 
   /* Fontes */
   --fonte-titulo: 'Playfair Display', Georgia, serif;
@@ -46,7 +46,7 @@
   --cor-borda: #5A4236;
   --cor-sucesso: #7DD3A0;
   --cor-rodape-fundo: #1A120E;
-  --cor-rodape-texto #F3D9C4;
+  --cor-rodape-texto: #F3D9C4;
 
   /* Detalhes */
   --sombra: 0 4px 16px rgba(0, 0, 0, 0.08);
