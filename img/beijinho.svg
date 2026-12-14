@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FDEEE2"/><circle cx="200" cy="165" r="120" fill="#F3D9C4"/><ellipse cx="200" cy="250" rx="150" ry="14" fill="#E9C9AE"/>
+  <defs>
+    <g id="b">
+      <path d="M-38 0h76l-10 42h-56z" fill="#E8A0A8"/>
+      <path d="M-26 0l4 42M-12 0l2 42M2 0l0 42M16 0l-2 42M28 0l-4 42" stroke="#d4848d" stroke-width="3"/>
+      <circle cx="0" cy="-12" r="34" fill="#FFFDF8" stroke="#EADBC8" stroke-width="2"/>
+      <circle cx="-11" cy="-24" r="9" fill="#ffffff"/>
+      <g fill="#E3D3BF">
+        <circle cx="-16" cy="-2" r="2"/><circle cx="12" cy="-4" r="2"/><circle cx="18" cy="-22" r="2"/>
+        <circle cx="-22" cy="-18" r="2"/><circle cx="4" cy="8" r="2"/><circle cx="-4" cy="-36" r="2"/>
+      </g>
+      <path d="M0 -46v-12" stroke="#5A3420" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="0" cy="-60" r="5" fill="#5A3420"/>
+    </g>
+  </defs>
+  <use href="#b" x="120" y="196"/>
+  <use href="#b" x="280" y="196"/>
+  <use href="#b" x="200" y="214"/>
+</svg>
