@@ -41,7 +41,7 @@ doces-da-vo-nena/
 
 ## Aprendizados
 
-[Escreva 2 ou 3 frases suas: o que foi mais desafiador e o que você aprendeu.]
+O mais desafiador foi transformar as regras da confeitaria em código: mínimo de 25 docinhos, venda de 25 em 25, cinco dias de antecedência e nada de retirada aos domingos e segundas. Aprendi a calcular em centavos para evitar erros de arredondamento e a tratar datas no fuso local, porque `new Date("2026-12-19")` usa o horário de Greenwich e pode mudar o dia. Também aprendi a separar os dados da apresentação: o cardápio e o simulador nascem da mesma lista de produtos, então um preço muda num lugar só.
 
 ## Créditos
 
