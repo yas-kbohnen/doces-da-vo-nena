@@ -191,7 +191,7 @@ a {
   font-weight: 700;
   color: var(--cor-primaria);
   text-decoration: none;
-  margin-right: auto
+  margin-right: auto;
 }
 
 .logo span {
@@ -304,9 +304,7 @@ a {
 /*Botão para alteraçõa do tema*/
 .mudar-tema {
   display: flex;
-  flex-direction: column;
   justify-content: center;
-  gap: 5px;
   width: 44px;
   height: 44px;
   padding: 10px;
@@ -314,6 +312,8 @@ a {
   border-radius: var(--raio);
   background: transparent;
   cursor: pointer;
+  color: var(--cor-primaria);
+  align-items: center;
 }
 
 /* ---------- Topo (hero) ---------- */
