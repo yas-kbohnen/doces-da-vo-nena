@@ -1,11 +1,16 @@
 const botaoMudarTema = document.querySelector('.mudar-tema');
+const iconeTema = botaoMudarTema.querySelector('span');
 
 function mudarTemaEscuro() {
   document.documentElement.dataset.tema = 'escuro';
+  iconeTema.textContent = 'light_mode';
+  botaoMudarTema.setAttribute('aria-label', 'Ativar modo claro');
 }
 
 function mudarTemaClaro() {
   document.documentElement.dataset.tema = 'claro';
+  iconeTema.textContent = 'dark_mode';
+  botaoMudarTema.setAttribute('aria-label', 'Ativar modo escuro');
 }
 
 botaoMudarTema.addEventListener('click', () => {
