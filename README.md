@@ -50,7 +50,17 @@ doces-da-vo-nena/
 
 ## Como foi feito
 
-Este projeto foi desenvolvido com auxílio de IA (Claude). Fiz o planejamento do site e das regras de negócio, escrevi e revisei os textos, testei o funcionamento e publiquei no GitHub Pages. O código foi gerado com a IA, e estou estudando cada parte para evoluir o projeto com melhorias minhas. O modo claro/escuro foi a primeira melhoria que implementei por conta própria, com a IA apenas revisando e tirando dúvidas.
+Este projeto foi desenvolvido com auxílio de IA (Claude). Fiz o planejamento do site e das regras de negócio, escrevi e revisei os textos, testei o funcionamento e publiquei no GitHub Pages. A base do código foi gerada com a IA, e estou estudando cada parte para evoluir o projeto com melhorias minhas.
+
+### Modo claro/escuro (implementado por mim)
+
+Foi a primeira melhoria que fiz por conta própria, com a IA apenas revisando e tirando dúvidas:
+
+- Segue o tema do sistema (`prefers-color-scheme`) até a pessoa escolher um, e depois lembra a escolha (`localStorage`).
+- Um script curto no `<head>` aplica o tema antes de a página aparecer, o que evita a "piscada" do tema claro.
+- Funciona mesmo sem acesso ao `localStorage` (`try/catch`) e ignora valores inválidos salvos.
+- As cores ficam em variáveis CSS nomeadas pela função, e o `color-scheme` adapta os controles nativos, como o calendário.
+- O botão é acessível: o `aria-label` muda conforme o tema, o foco aparece na navegação pelo teclado e o efeito de hover só vale em aparelhos com mouse.
 
 ## Créditos
 
