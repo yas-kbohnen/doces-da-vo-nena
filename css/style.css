@@ -49,8 +49,8 @@
   --cor-rodape-texto: #F3D9C4;
 
   /* Detalhes */
-  --sombra: 0 4px 16px rgba(0, 0, 0, 0.08);
-  --sombra-forte: 0 8px 24px rgba(0, 0, 0, 0.14);
+  --sombra: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --sombra-forte: 0 8px 24px rgba(0, 0, 0, 0.5);
 }
 
 /* ---------- Base ---------- */
@@ -860,7 +860,7 @@ textarea {
 }
 
 .logo--rodape span {
-  color: var(--cor-apoio);
+  color: var(--cor-rodape-texto);
 }
 
 .rodape__creditos {
