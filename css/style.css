@@ -8,12 +8,12 @@
 /* ---------- Variáveis ---------- */
 :root {
   /* Cores */
-  --cor-fundo: #FFF8F1;      /* creme */
-  --cor-primaria: #8B4A2B;   /* chocolate */
+  --cor-fundo: #FFF8F1;
+  --cor-primaria: #8B4A2B;
   --cor-primaria-escura: #6B3720;
-  --cor-destaque: #E8A0A8;   /* rosa doce */
-  --cor-apoio: #F3D9C4;      /* caramelo claro */
-  --cor-texto: #3B2A22;      /* marrom escuro */
+  --cor-destaque: #E8A0A8;
+  --cor-apoio: #F3D9C4;
+  --cor-texto: #3B2A22;
   --cor-erro: #C0392B;
   --cor-superficie: #FFFDF8;
   --cor-borda: #E3CDB8;
@@ -31,14 +31,14 @@
 }
 
 [data-tema="escuro"] {
-  --cor-fundo: #2A1E18;           /* chocolate bem escuro */
-  --cor-apoio: #3A2A21;           /* um tom acima do fundo: cards e seções alternadas */
-  --cor-texto: #F6E7DA;           /* creme */
-  --cor-primaria: #E8B48A;        /* caramelo claro: títulos, links e botões */
-  --cor-primaria-escura: #F2C9A2; /* hover dos botões (no escuro, o hover clareia) */
-  --cor-destaque: #E8A0A8;        /* o rosa continua igual */
-  --cor-erro: #FF8A80;            /* vermelho mais claro, para ler no fundo escuro */
-  --cor-superficie: #1F1612;          /* ⚠️ leia a observação abaixo */
+  --cor-fundo: #2A1E18;
+  --cor-apoio: #3A2A21;
+  --cor-texto: #F6E7DA;
+  --cor-primaria: #E8B48A;
+  --cor-primaria-escura: #F2C9A2;
+  --cor-destaque: #E8A0A8;
+  --cor-erro: #FF8A80;
+  --cor-superficie: #1F1612;
   --cor-borda: #5A4236;
 }
 
