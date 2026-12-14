@@ -318,11 +318,13 @@ a {
   transition: background-color var(--transicao), color var(--transicao), transform var(--transicao), box-shadow var(--transicao);
 }
 
-.mudar-tema:hover {
-  background-color: var(--cor-primaria);
-  color: var(--cor-superficie);
-  box-shadow: 0 4px 0 var(--cor-destaque);
-  transform: translateY(-2px);
+@media (hover: hover) {
+  .mudar-tema:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-superficie);
+   box-shadow: 0 4px 0 var(--cor-destaque);
+    transform: translateY(-2px);
+  }
 }
 
 /* ---------- Topo (hero) ---------- */
