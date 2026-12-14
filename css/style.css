@@ -17,6 +17,7 @@
   --cor-erro: #C0392B;
   --cor-superficie: #FFFDF8;
   --cor-borda: #E3CDB8;
+  --cor-sucesso: #2E7D4F;
 
   /* Fontes */
   --fonte-titulo: 'Playfair Display', Georgia, serif;
@@ -31,6 +32,7 @@
 }
 
 [data-tema="escuro"] {
+  /* Cores */
   --cor-fundo: #2A1E18;
   --cor-apoio: #3A2A21;
   --cor-texto: #F6E7DA;
@@ -40,6 +42,11 @@
   --cor-erro: #FF8A80;
   --cor-superficie: #1F1612;
   --cor-borda: #5A4236;
+  --cor-sucesso: #7DD3A0;
+
+  /* Detalhes */
+  --sombra: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --sombra-forte: 0 8px 24px rgba(0, 0, 0, 0.14);
 }
 
 /* ---------- Base ---------- */
@@ -554,7 +561,7 @@ a {
 }
 
 .totais__linha--desconto {
-  color: #2E7D4F;
+  color: var(--cor-sucesso);
   font-weight: 700;
 }
 
