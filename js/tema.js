@@ -4,7 +4,7 @@ const iconeTema = botaoMudarTema.querySelector('span');
 function aplicarTema(tema) {
   const estaEscuro = tema === 'escuro';
 
-  document.documentElement.dataset.tema = ???;
+  document.documentElement.dataset.tema = tema;
   iconeTema.textContent = estaEscuro ? 'light_mode' : 'dark_mode';
   botaoMudarTema.setAttribute('aria-label', estaEscuro ? 'Ativar modo claro' : 'Ativar modo escuro');
 }
