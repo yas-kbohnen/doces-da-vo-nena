@@ -181,7 +181,7 @@ a {
 .cabecalho__interno {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 8px;
   height: var(--altura-cabecalho);
 }
 
@@ -191,6 +191,7 @@ a {
   font-weight: 700;
   color: var(--cor-primaria);
   text-decoration: none;
+  margin-right: auto
 }
 
 .logo span {
