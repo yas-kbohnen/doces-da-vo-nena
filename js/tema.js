@@ -9,14 +9,6 @@ function salvarTema(tema) {
   }
 }
 
-function lerTemaSalvo() {
-  try {
-    return localStorage.getItem('docesDaVoNena.tema');
-  } catch (erro) {
-    return null;
-  }
-}
-
 function aplicarTema(tema) {
   const estaEscuro = tema === 'escuro';
 
@@ -33,15 +25,4 @@ botaoMudarTema.addEventListener('click', () => {
   salvarTema(novoTema);
 });
 
-const temaSalvo = lerTemaSalvo();
-const sistemaEscuro = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-let temaInicial = temaSalvo;
-
-if (temaInicial === null) {
-  temaInicial = sistemaEscuro ? 'escuro' : 'claro';
-}
-
-if (temaInicial === 'escuro') {
-  aplicarTema('escuro');
-}
+aplicarTema(document.documentElement.dataset.tema);
