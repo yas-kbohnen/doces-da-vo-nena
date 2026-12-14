@@ -5,12 +5,14 @@ function mudarTemaEscuro() {
   document.documentElement.dataset.tema = 'escuro';
   iconeTema.textContent = 'light_mode';
   botaoMudarTema.setAttribute('aria-label', 'Ativar modo claro');
+  localStorage.setItem('docesDaVoNena.tema', 'escuro');
 }
 
 function mudarTemaClaro() {
   document.documentElement.dataset.tema = 'claro';
   iconeTema.textContent = 'dark_mode';
   botaoMudarTema.setAttribute('aria-label', 'Ativar modo escuro');
+  localStorage.setItem('docesDaVoNena.tema', 'claro');
 }
 
 botaoMudarTema.addEventListener('click', () => {
