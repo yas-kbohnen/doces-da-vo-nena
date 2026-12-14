@@ -24,7 +24,7 @@
       // sem localStorage: segue o sistema
     }
 
-    if (temaInicial === null) {
+    if (temaInicial !== 'claro' && temaInicial !== 'escuro') {
       temaInicial = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
     }
 
