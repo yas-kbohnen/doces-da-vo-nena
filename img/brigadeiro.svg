@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FDEEE2"/><circle cx="200" cy="165" r="120" fill="#F3D9C4"/><ellipse cx="200" cy="250" rx="150" ry="14" fill="#E9C9AE"/>
+  <defs>
+    <g id="b">
+      <path d="M-38 0h76l-10 42h-56z" fill="#E8A0A8"/>
+      <path d="M-26 0l4 42M-12 0l2 42M2 0l0 42M16 0l-2 42M28 0l-4 42" stroke="#d4848d" stroke-width="3"/>
+      <circle cx="0" cy="-12" r="34" fill="#7A3E22"/>
+      <circle cx="-10" cy="-24" r="10" fill="#8B4A2B"/>
+      <g fill="#3B2A22">
+        <rect x="-18" y="-34" width="9" height="3" rx="1.5" transform="rotate(25 -14 -32)"/>
+        <rect x="4" y="-38" width="9" height="3" rx="1.5" transform="rotate(-30 8 -36)"/>
+        <rect x="14" y="-18" width="9" height="3" rx="1.5" transform="rotate(70 18 -16)"/>
+        <rect x="-24" y="-10" width="9" height="3" rx="1.5" transform="rotate(-50 -20 -8)"/>
+        <rect x="-4" y="-6" width="9" height="3" rx="1.5" transform="rotate(10 0 -4)"/>
+        <rect x="18" y="-36" width="9" height="3" rx="1.5" transform="rotate(45 22 -34)"/>
+        <rect x="-10" y="-46" width="9" height="3" rx="1.5" transform="rotate(-10 -6 -44)"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#b" x="120" y="196"/>
+  <use href="#b" x="280" y="196"/>
+  <use href="#b" x="200" y="210"/>
+</svg>

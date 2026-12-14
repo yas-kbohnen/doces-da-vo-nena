@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Doces da Vó Nena: confeitaria caseira (fictícia) com receitas de família. Monte sua encomenda e veja o total na hora.">
+  <title>Doces da Vó Nena | Receitas de família, feitas à mão</title>
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- 1. Cabeçalho e menu -->
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="logo" href="#inicio">Doces da <span>Vó Nena</span></a>
+
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span class="menu-botao__linha"></span>
+        <span class="menu-botao__linha"></span>
+        <span class="menu-botao__linha"></span>
+      </button>
+
+      <nav class="menu" id="menu-principal" aria-label="Menu principal">
+        <ul class="menu__lista">
+          <li><a href="#sobre">Quem somos</a></li>
+          <li><a href="#cardapio">Nossos doces</a></li>
+          <li><a href="#encomenda">Encomenda</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 2. Topo (hero) -->
+    <section class="hero" id="inicio">
+      <div class="container hero__interno">
+        <div class="hero__texto">
+          <p class="hero__selo">Confeitaria caseira desde 2019</p>
+          <h1 class="hero__titulo">Doces da Vó Nena</h1>
+          <p class="hero__frase">Receitas de família, feitas à mão, para os seus melhores momentos.</p>
+          <a class="botao" href="#encomenda">Faça sua encomenda</a>
+        </div>
+        <img class="hero__imagem" src="img/hero.svg" alt="Ilustração de um bolo confeitado sobre uma boleira, cercado de brigadeiros" width="480" height="400">
+      </div>
+    </section>
+
+    <!-- 3. Quem somos -->
+    <section class="secao secao--alternada" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="container sobre">
+        <img class="sobre__imagem" src="img/sobre.svg" alt="Ilustração de um caderno de receitas aberto ao lado de um rolo de massa e uma colher de pau" width="420" height="360" loading="lazy">
+        <div class="sobre__texto">
+          <h2 class="secao__titulo" id="titulo-sobre">Quem somos</h2>
+          <p>A Doces da Vó Nena nasceu em 2019, na cozinha de casa, quando a dona Helena decidiu transformar as receitas da família em um pequeno negócio. No começo, os bolos eram vendidos apenas para os vizinhos, mas logo a notícia se espalhou pelo bairro.</p>
+          <p>Hoje, atendemos encomendas para aniversários, casamentos e eventos corporativos. Todos os nossos produtos são feitos à mão, com ingredientes selecionados e muito carinho. Nossos brigadeiros gourmet, por exemplo, são o carro-chefe da casa e já conquistaram clientes de toda a cidade.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Nossos doces (os cards são gerados em js/cardapio.js) -->
+    <section class="secao" id="cardapio" aria-labelledby="titulo-cardapio">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-cardapio">Nossos doces</h2>
+        <p class="secao__subtitulo">Tudo feito sob encomenda, do jeitinho que a vó ensinou.</p>
+        <ul class="cardapio" id="lista-cardapio"></ul>
+        <noscript><p>Ative o JavaScript para ver o cardápio e montar sua encomenda.</p></noscript>
+      </div>
+    </section>
+
+    <!-- 5. Monte sua encomenda -->
+    <section class="secao secao--alternada" id="encomenda" aria-labelledby="titulo-encomenda">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-encomenda">Monte sua encomenda</h2>
+        <p class="secao__subtitulo">Escolha os doces, confira o total e preencha seus dados.</p>
+
+        <form class="encomenda" id="form-encomenda" novalidate>
+          <fieldset class="painel encomenda__itens">
+            <legend class="painel__titulo">1. Escolha os doces</legend>
+            <div id="lista-itens" class="itens"></div>
+            <p class="erro" id="erro-itens" role="alert"></p>
+
+            <dl class="totais" aria-live="polite">
+              <div class="totais__linha">
+                <dt>Subtotal</dt>
+                <dd id="valor-subtotal">R$ 0,00</dd>
+              </div>
+              <div class="totais__linha totais__linha--desconto" id="linha-desconto" hidden>
+                <dt>Desconto (10%)</dt>
+                <dd id="valor-desconto">− R$ 0,00</dd>
+              </div>
+              <div class="totais__linha totais__linha--total">
+                <dt>Total</dt>
+                <dd id="valor-total">R$ 0,00</dd>
+              </div>
+            </dl>
+            <p class="dica" id="dica-desconto">Pedidos acima de R$ 300,00 ganham 10% de desconto.</p>
+          </fieldset>
+
+          <fieldset class="painel encomenda__dados">
+            <legend class="painel__titulo">2. Seus dados</legend>
+
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" autocomplete="name" aria-describedby="erro-nome">
+              <p class="erro" id="erro-nome"></p>
+            </div>
+
+            <div class="campo">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" autocomplete="tel-national" inputmode="numeric" placeholder="(00) 00000-0000" maxlength="15" aria-describedby="erro-telefone">
+              <p class="erro" id="erro-telefone"></p>
+            </div>
+
+            <div class="campo">
+              <label for="data">Data de retirada</label>
+              <input type="date" id="data" name="data" aria-describedby="dica-data erro-data">
+              <p class="dica" id="dica-data">Com no mínimo 5 dias de antecedência, de terça a sábado.</p>
+              <p class="erro" id="erro-data"></p>
+            </div>
+
+            <fieldset class="campo campo--grupo" aria-describedby="erro-pagamento">
+              <legend>Forma de pagamento</legend>
+              <div class="opcoes">
+                <label class="opcao"><input type="radio" name="pagamento" value="pix"> Pix</label>
+                <label class="opcao"><input type="radio" name="pagamento" value="cartao"> Cartão</label>
+                <label class="opcao"><input type="radio" name="pagamento" value="dinheiro"> Dinheiro</label>
+              </div>
+              <p class="erro" id="erro-pagamento"></p>
+            </fieldset>
+
+            <div class="campo">
+              <label for="observacoes">Observações <span class="opcional">(opcional)</span></label>
+              <textarea id="observacoes" name="observacoes" rows="3" maxlength="200" aria-describedby="contador-observacoes erro-observacoes"></textarea>
+              <p class="dica contador" id="contador-observacoes">0/200 caracteres</p>
+              <p class="erro" id="erro-observacoes"></p>
+            </div>
+
+            <button class="botao botao--largo" type="submit">Confirmar encomenda</button>
+            <p class="aviso-simulacao">Este site é uma simulação: nenhum pedido é enviado de verdade.</p>
+          </fieldset>
+        </form>
+
+        <div class="painel resumo" id="resumo" tabindex="-1" hidden></div>
+      </div>
+    </section>
+
+    <!-- 6. Como funciona -->
+    <section class="secao" id="como-funciona" aria-labelledby="titulo-como-funciona">
+      <div class="container">
+        <h2 class="secao__titulo" id="titulo-como-funciona">Como funciona</h2>
+        <ol class="passos">
+          <li class="passo">
+            <span class="passo__numero" aria-hidden="true">1</span>
+            <h3 class="passo__titulo">Monte sua encomenda</h3>
+            <p>Monte sua encomenda no simulador e confira o total.</p>
+          </li>
+          <li class="passo">
+            <span class="passo__numero" aria-hidden="true">2</span>
+            <h3 class="passo__titulo">Escolha a data</h3>
+            <p>Escolha a data de retirada, com no mínimo cinco dias de antecedência.</p>
+          </li>
+          <li class="passo">
+            <span class="passo__numero" aria-hidden="true">3</span>
+            <h3 class="passo__titulo">Retire e pague</h3>
+            <p>Pague por Pix, cartão ou dinheiro na retirada.</p>
+          </li>
+        </ol>
+
+        <div class="regras">
+          <h3 class="regras__titulo">Bom saber</h3>
+          <ul>
+            <li>Brigadeiros e beijinhos são vendidos de 25 em 25, com mínimo de 25 unidades de cada.</li>
+            <li>Retiradas de terça a sábado, das 9h às 18h.</li>
+            <li>Pedidos acima de R$ 300,00 ganham 10% de desconto.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Rodapé -->
+  <footer class="rodape" id="contato">
+    <div class="container rodape__interno">
+      <div class="rodape__bloco">
+        <p class="logo logo--rodape">Doces da <span>Vó Nena</span></p>
+        <p>Receitas de família, feitas à mão.</p>
+      </div>
+      <div class="rodape__bloco">
+        <h2 class="rodape__titulo">Endereço</h2>
+        <address>Rua das Flores, 123, Centro (fictício)</address>
+      </div>
+      <div class="rodape__bloco">
+        <h2 class="rodape__titulo">Horário</h2>
+        <p>Terça a sábado, das 9h às 18h</p>
+      </div>
+      <div class="rodape__bloco">
+        <h2 class="rodape__titulo">Redes sociais</h2>
+        <p>Instagram e Facebook: @docesdavonena (fictício)</p>
+      </div>
+    </div>
+    <div class="container rodape__creditos">
+      <p>Projeto de portfólio de <a href="https://github.com/yas-kbohnen">Yasmin Kaefer Bohnen</a>. Empresa fictícia.</p>
+      <p>Preços fictícios. Ilustrações feitas para este projeto.</p>
+    </div>
+  </footer>
+
+  <script src="js/produtos.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/cardapio.js" defer></script>
+  <script src="js/encomenda.js" defer></script>
+</body>
+</html>

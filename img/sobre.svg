@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 360">
+  <circle cx="210" cy="180" r="160" fill="#FFF8F1"/>
+  <!-- caderno -->
+  <g transform="rotate(-6 200 190)">
+    <rect x="70" y="90" width="270" height="190" rx="10" fill="#8B4A2B"/>
+    <path d="M84 100h118v170H96a12 12 0 0 1-12-12z" fill="#FFFDF8"/>
+    <path d="M208 100h118v158a12 12 0 0 1-12 12H208z" fill="#FFFDF8"/>
+    <path d="M205 96v178" stroke="#6B3720" stroke-width="6"/>
+    <text x="143" y="130" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#8B4A2B">Receitas</text>
+    <text x="143" y="150" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#8B4A2B">da Vó</text>
+    <path d="M143 186c-10-14-32-4-20 12l20 18 20-18c12-16-10-26-20-12z" fill="#E8A0A8"/>
+    <g stroke="#E3CDB8" stroke-width="3" stroke-linecap="round">
+      <path d="M224 128h86M224 148h70M224 168h82M224 188h60M224 208h86M224 228h50M104 240h80"/>
+    </g>
+  </g>
+  <!-- rolo de massa -->
+  <g transform="rotate(28 330 290)">
+    <rect x="260" y="280" width="120" height="26" rx="13" fill="#D9A066"/>
+    <rect x="236" y="287" width="28" height="12" rx="6" fill="#B9824B"/>
+    <rect x="376" y="287" width="28" height="12" rx="6" fill="#B9824B"/>
+  </g>
+  <!-- colher de pau -->
+  <g transform="rotate(-35 80 300)">
+    <ellipse cx="80" cy="250" rx="18" ry="26" fill="#C58A50"/>
+    <rect x="75" y="272" width="10" height="90" rx="5" fill="#C58A50"/>
+  </g>
+</svg>

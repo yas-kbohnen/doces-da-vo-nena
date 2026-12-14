@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FDEEE2"/><circle cx="200" cy="165" r="120" fill="#F3D9C4"/><ellipse cx="200" cy="250" rx="150" ry="14" fill="#E9C9AE"/>
+  <ellipse cx="200" cy="244" rx="140" ry="16" fill="#FFFDF8"/>
+  <!-- coxinha -->
+  <path d="M130 106c10 0 46 70 46 102a40 34 0 0 1-92 0c0-32 36-102 46-102z" fill="#D98A3D"/>
+  <path d="M130 106c4 0 18 28 28 56" stroke="#F0B26B" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <g fill="#B86E2A"><circle cx="112" cy="200" r="2.5"/><circle cx="140" cy="186" r="2.5"/><circle cx="150" cy="216" r="2.5"/><circle cx="122" cy="226" r="2.5"/><circle cx="130" cy="160" r="2.5"/></g>
+  <!-- risole -->
+  <path d="M190 236a64 60 0 0 1 128 0z" fill="#E0A04E"/>
+  <path d="M190 236h128" stroke="#C47F30" stroke-width="6" stroke-linecap="round"/>
+  <path d="M206 222c10-30 40-46 70-38" stroke="#F3C27E" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- bolinha de queijo -->
+  <circle cx="300" cy="150" r="34" fill="#E8B04E"/>
+  <circle cx="290" cy="140" r="10" fill="#F5CF84"/>
+  <g fill="#C98A2E"><circle cx="312" cy="160" r="2.5"/><circle cx="296" cy="168" r="2.5"/><circle cx="318" cy="140" r="2.5"/></g>
+</svg>
