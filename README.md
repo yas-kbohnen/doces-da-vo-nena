@@ -14,6 +14,7 @@ Site de uma página para uma confeitaria fictícia, com um simulador de encomend
 - Regras de negócio: quantidades mínimas, múltiplos de 25, 5 dias de antecedência e desconto acima de R$ 300
 - Validação de formulário com mensagens de erro e máscara de telefone
 - Último pedido salvo no navegador (localStorage)
+- Modo claro/escuro com a escolha salva no navegador (localStorage)
 
 ## Tecnologias
 
